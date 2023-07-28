@@ -284,7 +284,7 @@ public class CommunityService {
 </div>
 </details>
 <details>
-<summary>CommunityMapper(interface)</summary>
+<summary>CommunityMapper(Interface)</summary>
 <div markdown="1">
 
 ```
@@ -330,6 +330,7 @@ public interface CommunityMapper {
 <summary>CommunityMapper.xml</summary>
 <div markdown="1">
 
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.example.winwin.mapper.board.CommunityMapper">
@@ -448,12 +449,8 @@ public interface CommunityMapper {
     </select>
 
 </mapper>
-
-```
-
 ```
 
 </div>
 </details>
-
 
